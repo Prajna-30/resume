@@ -1,37 +1,33 @@
-import React, { useState } from "react";
-import Form from "./components/Form";
-import ResumePreview from "./components/ResumePreview";
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-function App() {
+import HomePage from "./pages/HomePage";
+import Login from "./components/auth/Login";
+import Signup from "./components/auth/Signup";
+import BuilderPage from "./pages/BuilderPage";
 
-const [data,setData] = useState({})
-const [template,setTemplate] = useState(1)
+function App(){
 
-return (
+return(
 
-<div className="container">
+<Router>
 
-<h1>Resume Forger</h1>
+<Routes>
 
-<Form setData={setData}/>
+<Route path="/" element={<HomePage />} />
 
-<div className="template-buttons">
+<Route path="/login" element={<Login />} />
 
-<h3>Select Template</h3>
+<Route path="/signup" element={<Signup />} />
 
-<button onClick={()=>setTemplate(1)}>Template 1</button>
-<button onClick={()=>setTemplate(2)}>Template 2</button>
-<button onClick={()=>setTemplate(3)}>Template 3</button>
-<button onClick={()=>setTemplate(4)}>Template 4</button>
-<button onClick={()=>setTemplate(5)}>Template 5</button>
+<Route path="/builder" element={<BuilderPage />} />
 
-</div>
+</Routes>
 
-<ResumePreview data={data} template={template}/>
-
-</div>
+</Router>
 
 )
+
 }
 
-export default App
+export default App;

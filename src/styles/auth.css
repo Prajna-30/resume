@@ -1,0 +1,301 @@
+/* PAGE */
+
+.login-page{
+min-height:100vh;
+background:#92b0cf;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:20px;
+font-weight:600;
+display:flex;
+align-items:center;
+gap:8px;
+color:#111827;
+}
+
+.logo-icon{
+background:#284c9b;
+color:white;
+padding:6px 8px;
+border-radius:6px;
+font-size:14px;
+}
+
+.nav-button{
+background:#2563eb;
+color:rgb(193, 159, 159);
+border:none;
+padding:8px 16px;
+border-radius:6px;
+cursor:pointer;
+font-weight:500;
+}
+
+/* LOGIN SECTION */
+
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#467ae1,#000000);
+animation:bgmove 10s infinite alternate;
+}
+
+
+
+/* CARD */
+
+.login-card{
+background:white;
+padding:40px;
+width:360px;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+text-align:center;
+animation:float 4s ease-in-out infinite;
+}
+
+
+
+/* LOGO */
+
+.logo{
+color:#1855c7;
+margin-bottom:10px;
+}
+
+/* INPUTS */
+
+.login-card input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:6px;
+font-size:14px;
+}
+
+/* PASSWORD BOX */
+
+.password-box{
+position:relative;
+}
+
+.toggle{
+position:absolute;
+right:10px;
+top:10px;
+cursor:pointer;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:6px;
+background:linear-gradient(135deg,#6c7fa3,#7670b4);
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-bottom:10px;
+}
+
+.login-btn:hover{
+opacity:0.9;
+}
+
+/* GOOGLE BUTTON */
+
+.google-btn{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:6px;
+background:rgb(66, 168, 73);
+cursor:pointer;
+}
+
+/* SIGNUP */
+
+.signup-text{
+margin-top:15px;
+font-size:14px;
+}
+
+.signup-text span{
+color:#4f8cff;
+cursor:pointer;
+font-weight:600;
+}
+/* SIGNUP */
+
+.signup-text{
+margin-top:20px;
+font-size:14px;
+}
+
+.signup-text span{
+color:#4f8cff;
+cursor:pointer;
+font-weight:600;
+margin-left:5px;
+}
+.auth-page{
+display:flex;
+height:100vh;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* LEFT SIDE */
+
+.auth-left{
+flex:1;
+background:#4a8d9e;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:80px;
+}
+
+.brand-title{
+font-size:40px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.brand-text{
+font-size:18px;
+line-height:1.6;
+max-width:400px;
+}
+
+/* RIGHT SIDE */
+
+.auth-right{
+flex:1;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#f8fafc;
+}
+
+/* FORM BOX */
+
+.auth-box{
+width:340px;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.auth-box h2{
+margin-bottom:10px;
+}
+
+.auth-sub{
+font-size:14px;
+color:#6b7280;
+margin-bottom:20px;
+}
+
+.auth-box input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+.auth-box button{
+width:100%;
+padding:12px;
+background:#6889d1;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.auth-box button:hover{
+background:#489dae;
+}
+
+.auth-box span{
+color:#25b6eb;
+cursor:pointer;
+font-weight:500;
+}
+.login-box{
+position:relative;
+z-index:2;
+width:360px;
+padding:40px;
+
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(12px);
+
+border-radius:14px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+
+text-align:center;
+}
+.login-page{
+display:flex;
+height:100vh;
+position:relative;
+overflow:hidden;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* floating shapes */
+
+.login-page::before,
+.login-page::after{
+content:"";
+position:absolute;
+border-radius:50%;
+filter:blur(80px);
+opacity:0.6;
+z-index:0;
+}
+
+.login-page::before{
+width:400px;
+height:400px;
+background:#6a5cff;
+top:-100px;
+left:-100px;
+}
+
+.login-page::after{
+width:350px;
+height:350px;
+background:#4f8cff;
+bottom:-120px;
+right:-120px;
+}
+.login-left h1{
+font-size:44px;
+font-weight:700;
+letter-spacing:1px;
+}

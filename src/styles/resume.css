@@ -1,3 +1,5 @@
+/* ================= BASE RESUME PAGE ================= */
+
 .resume{
 width:210mm;
 min-height:297mm;
@@ -5,29 +7,29 @@ background:white;
 margin:auto;
 padding:35px;
 box-shadow:0 0 10px rgba(0,0,0,0.15);
-font-family: 'Segoe UI', sans-serif;
+font-family:'Segoe UI',sans-serif;
 line-height:1.6;
+overflow-x:hidden;
 }
 
-/* profile image */
+/* prevent long text overflow */
 
-.profile{
-width:110px;
-height:110px;
-border-radius:50%;
-object-fit:cover;
-margin-bottom:10px;
-border:3px solid #ddd;
+.resume p,
+.resume li,
+.resume div{
+word-wrap:break-word;
+overflow-wrap:break-word;
+white-space:pre-wrap;
 }
 
 /* headings */
 
-h1{
+.resume h1{
 font-size:28px;
 margin-bottom:5px;
 }
 
-h2{
+.resume h2{
 font-size:18px;
 margin-top:20px;
 margin-bottom:8px;
@@ -35,14 +37,25 @@ text-transform:uppercase;
 letter-spacing:1px;
 }
 
-p{
+.resume p{
 font-size:14px;
 color:#444;
 }
 
+/* list spacing */
+
+.resume ul{
+padding-left:18px;
+}
+
+.resume li{
+margin-bottom:4px;
+}
+
+/* ================= PROFILE PHOTO ================= */
+
 
 /* ================= TEMPLATE 1 ================= */
-/* Black & White Classic */
 
 .template1{
 text-align:center;
@@ -59,7 +72,6 @@ padding-bottom:3px;
 }
 
 /* ================= TEMPLATE 2 ================= */
-/* Blue Corporate Resume */
 
 .template2{
 display:flex;
@@ -91,9 +103,7 @@ color:#0d47a1;
 border-bottom:2px solid #0d47a1;
 }
 
-
 /* ================= TEMPLATE 3 ================= */
-/* Modern Grey Resume */
 
 .template3{
 text-align:center;
@@ -112,9 +122,7 @@ border-bottom:2px solid #424242;
 display:inline-block;
 }
 
-
 /* ================= TEMPLATE 4 ================= */
-/* Navy Elegant Resume */
 
 .template4{
 display:flex;
@@ -142,9 +150,7 @@ color:#1a237e;
 border-bottom:2px solid #1a237e;
 }
 
-
 /* ================= TEMPLATE 5 ================= */
-/* Teal Creative Professional */
 
 .template5{
 padding:10px;
@@ -171,24 +177,109 @@ display:inline-block;
 margin-bottom:18px;
 }
 
+/* ================= MODERN TEMPLATE ================= */
+
+.template-modern{
+background:white;
+padding:30px;
+}
+
+.template-modern .header{
+text-align:center;
+}
+
+.template-modern .photo{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+.template-modern h2{
+border-bottom:2px solid #333;
+}
+
+/* ================= TOOLBAR ================= */
+
+.preview{
+width:60%;
+display:flex;
+flex-direction:column;
+}
+
+.toolbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+background:#ffffff;
+padding:10px 15px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+.left-tools{
+display:flex;
+gap:10px;
+align-items:center;
+}
+
+.right-tools{
+margin-left:auto;
+}
+
+/* dropdown */
+
+select{
+padding:7px 10px;
+border-radius:6px;
+border:1px solid #ccc;
+background:white;
+}
+
 /* buttons */
 
-.buttons{
-text-align:center;
-margin:25px;
-}
-
-.buttons button{
-background:#1976d2;
-border:none;
+.save-btn{
+background:#10b981;
 color:white;
-padding:10px 18px;
-margin:5px;
-border-radius:5px;
+border:none;
+padding:7px 14px;
+border-radius:6px;
 cursor:pointer;
-font-size:14px;
 }
 
-.buttons button:hover{
-background:#0d47a1;
+.download-btn{
+background:#2563eb;
+color:white;
+border:none;
+padding:7px 14px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.download-btn:hover{
+background:#1d4ed8;
+}
+
+.save-btn:hover{
+background:#059669;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+.builder{
+flex-direction:column;
+}
+
+.preview{
+width:100%;
+}
+
+.resume{
+width:100%;
+}
+
 }

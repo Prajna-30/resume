@@ -1,6 +1,6 @@
 body{
 font-family:'Segoe UI',sans-serif;
-background:#eef2f7;
+background:#a0b8d5;
 }
 
 .container{
@@ -36,7 +36,7 @@ min-height:80px;
 
 button{
 padding:10px 20px;
-background:#1976d2;
+background:#3f6346;
 color:white;
 border:none;
 border-radius:5px;
@@ -80,4 +80,72 @@ button{
 padding:10px 20px;
 margin:10px;
 cursor:pointer;
+}
+.container{
+width:90%;
+margin:auto;
+}
+
+.builder{
+display:flex;
+gap:40px;
+}
+
+.form{
+width:40%;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+.skills-input-container{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+gap:6px;
+padding:8px;
+border:1px solid #ccc;
+border-radius:6px;
+min-height:42px;
+}
+
+.skill-input{
+border:none;
+outline:none;
+flex:1;
+min-width:120px;
+}
+
+.skill-tag{
+display:flex;
+align-items:center;
+background:#e3f2fd;
+color:#0d47a1;
+padding:5px 10px;
+border-radius:15px;
+font-size:13px;
+}
+
+.remove-skill{
+margin-left:6px;
+cursor:pointer;
+font-weight:bold;
+}
+.builder{
+display:flex;
+gap:20px;        /* space between form and preview only */
+align-items:flex-start;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:8px;
 }
